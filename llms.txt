@@ -1,0 +1,19 @@
+# redact-media-documents-python
+
+> A typed Python service boundary for redacting PII from media PDFs before archive delivery.
+
+## What this repository proves
+
+User outcome: A small request boundary that makes redaction-before-archive a testable state transition.
+Use case: media privacy archive
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiPdfClient`
+
+Infrai capabilities used: pdf.redact, pdf.job.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_media_archive.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
